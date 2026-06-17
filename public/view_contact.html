@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>View Contacts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <button
+            class="back-btn"
+            onclick="location.href='index.html'">
+            ← Back
+        </button>
+
+        <h1>View Contacts</h1>
+
+    </div>
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Contact"
+            onkeyup="searchContacts()">
+
+    </div>
+
+    <div id="contact-list">
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+
+        loadContacts();
+
+        const params =
+            new URLSearchParams(
+                window.location.search
+            );
+
+        if(params.get("search") === "true") {
+
+            document
+                .getElementById("search")
+                .focus();
+        }
+
+    </script>
+
+</body>
+
+</html>

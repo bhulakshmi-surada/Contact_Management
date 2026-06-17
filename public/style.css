@@ -1,0 +1,168 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+
+.main {
+    background-color: #09417d;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+}
+
+.main h1 {
+    margin: 0;
+    color: white;
+}
+
+/* Search Button on Home Page */
+
+.search-container {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+}
+
+.search-container input {
+    width: 250px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Home Page Buttons */
+
+
+
+
+
+/* General Button Style */
+
+button {
+    padding: 12px 18px;
+    background-color: #09417d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Form Page */
+
+.form-container {
+    width: 400px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Back Button */
+
+.back-btn {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    background-color: #6c757d;
+}
+
+.back-btn:hover {
+    background-color: #5a6268;
+}
+
+/* View Contacts */
+
+#contact-list {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.contact-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact-info {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Footer */
+
+
+.footer {
+    background-color: #09417d;
+    color: white;
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    text-align: center;
+
+    padding: 15px 0;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+#butt {
+
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+    margin-top: 80px;
+}
+
+#add,
+#view {
+
+    width: 220px;
+    height: 80px;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.search-btn-container {
+
+    display: flex;
+    justify-content: center;
+     
+    margin-top: 40px;
+}
+
+#search-btn {
+
+    width: 300px;
+    height: 50px;
+
+    font-size: 18px;
+    font-weight: bold;
+}
